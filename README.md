@@ -1,19 +1,15 @@
+
 <div align="center">
 
-  
-```
+  <img src="./gabrielbanner.png" width="100%" alt="Gabriel Biagi - Full-Stack Developer"/>
 
+  <br/>
 
- ▄████  ▄████▄ █████▄ █████▄  ██ ██████ ██       █████▄ ██ ▄████▄  ▄████  ██     ▀█▄ 
-██  ▄▄▄ ██▄▄██ ██▄▄██ ██▄▄██▄ ██ ██▄▄   ██       ██▄▄██ ██ ██▄▄██ ██  ▄▄▄ ██   ▀  ██ 
- ▀███▀  ██  ██ ██▄▄█▀ ██   ██ ██ ██▄▄▄▄ ██████   ██▄▄█▀ ██ ██  ██  ▀███▀  ██   ▄ ▄█▀ 
-                                                                                
-```
-### Full-Stack Developer
+  ### Full-Stack Developer
 
-Building digital experiences through code, creativity and technology.
+  Building digital experiences through code, creativity and technology.
 
-[Portfolio](https://gabrielbiagi.vercel.app) · [Instagram](https://instagram.com/gbzera0)
+  [Portfolio](https://gabrielbiagi.vercel.app) · [Instagram](https://instagram.com/gbzera0)
 
 </div>
 
@@ -75,4 +71,3 @@ I enjoy creating websites and interfaces, combining functionality, design and pe
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" height="40" alt="TypeScript"/>
   </a>
 </p>
-
