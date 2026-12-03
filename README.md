@@ -27,9 +27,9 @@ Languages:
              JavaScript, TypeScript
              Python, Java
 
-Technologies:
-             React, Node.js
-             Vite, Supabase
+Real Languages:
+              Portuguese, English,
+              Spanish
 </pre>
 
 </td>
